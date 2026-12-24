@@ -1,8 +1,10 @@
-# VODKA for macOS (Expanded)
+# VODKA for macOS (Expanded) [deprecated]
 
 An expanded macOS build focused on Apple Silicon + Metal 4 stability, visuals,
 controller support, and long-session performance. Bring your own unpacked Xbox
-Series game files (tested executable: `1.0.2.1`).
+Series game files (tested executable: `1.0.2.1`). 
+
+UPDATE: This is more of a beta testing branch, and at the moment is not even running on latest updates. I have always submitted every working update back to vodka macOS. Please support the original dev! 
 
 ## What’s added in `vodka-macos-expanded`
 
